@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widgetRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="18dp"
+    android:background="@drawable/widget_bg">
+
+    <ImageView
+        android:id="@+id/widgetCat"
+        android:layout_width="90dp"
+        android:layout_height="90dp"
+        android:src="@drawable/little_cat"
+        android:scaleType="fitCenter" />
+
+    <TextView
+        android:id="@+id/widgetTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="리아의 냥생활시계"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#FF7AA8"
+        android:gravity="center" />
+
+    <TextView
+        android:id="@+id/widgetContent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="15:00 수학"
+        android:textSize="34sp"
+        android:textStyle="bold"
+        android:textColor="#7A7A7A"
+        android:gravity="center"
+        android:layout_marginTop="10dp" />
+
+</LinearLayout>
